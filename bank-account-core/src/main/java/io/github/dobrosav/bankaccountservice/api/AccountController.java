@@ -1,4 +1,4 @@
-package rs.yettelbank.bankaccountservice.api;
+package io.github.dobrosav.bankaccountservice.api;
 
 import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.responses.ApiResponse;
@@ -9,13 +9,13 @@ import org.apache.coyote.BadRequestException;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
-import rs.yettelbank.bankaccountservice.api.model.request.OpenAccountRequestDTO;
-import rs.yettelbank.bankaccountservice.api.model.request.TransferRequestDTO;
-import rs.yettelbank.bankaccountservice.api.model.request.UpdateAccountStatusRequestDTO;
-import rs.yettelbank.bankaccountservice.api.model.request.UpdateBalanceRequestDTO;
-import rs.yettelbank.bankaccountservice.api.model.response.AccountResponseDTO;
-import rs.yettelbank.bankaccountservice.model.TransactionType;
-import rs.yettelbank.bankaccountservice.service.AccountService;
+import io.github.dobrosav.bankaccountservice.api.model.request.OpenAccountRequestDTO;
+import io.github.dobrosav.bankaccountservice.api.model.request.TransferRequestDTO;
+import io.github.dobrosav.bankaccountservice.api.model.request.UpdateAccountStatusRequestDTO;
+import io.github.dobrosav.bankaccountservice.api.model.request.UpdateBalanceRequestDTO;
+import io.github.dobrosav.bankaccountservice.api.model.response.AccountResponseDTO;
+import io.github.dobrosav.bankaccountservice.model.TransactionType;
+import io.github.dobrosav.bankaccountservice.service.AccountService;
 
 import java.util.List;
 

@@ -1,4 +1,4 @@
-package rs.yettelbank.bankaccountservice;
+package io.github.dobrosav.bankaccountservice;
 
 import org.springframework.boot.test.context.SpringBootTest;
 import org.springframework.boot.testcontainers.service.connection.ServiceConnection;

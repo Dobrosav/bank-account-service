@@ -1,7 +1,7 @@
-package rs.yettelbank.bankaccountservice.api.model.request;
+package io.github.dobrosav.bankaccountservice.api.model.request;
 
 import jakarta.validation.constraints.NotNull;
-import rs.yettelbank.bankaccountservice.model.AccountStatus;
+import io.github.dobrosav.bankaccountservice.model.AccountStatus;
 
 import java.util.Objects;
 

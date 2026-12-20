@@ -1,10 +1,10 @@
-package rs.yettelbank.bankaccountservice.db.repo;
+package io.github.dobrosav.bankaccountservice.db.repo;
 
 import org.springframework.data.repository.CrudRepository;
 import org.springframework.stereotype.Repository;
-import rs.yettelbank.bankaccountservice.db.entity.Account;
-import rs.yettelbank.bankaccountservice.model.AccountStatus;
-import rs.yettelbank.bankaccountservice.model.AccountType;
+import io.github.dobrosav.bankaccountservice.db.entity.Account;
+import io.github.dobrosav.bankaccountservice.model.AccountStatus;
+import io.github.dobrosav.bankaccountservice.model.AccountType;
 
 import java.util.List;
 import java.util.Optional;

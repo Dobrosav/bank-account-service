@@ -1,4 +1,4 @@
-package rs.yettelbank.bankaccountservice.exception;
+package io.github.dobrosav.bankaccountservice.exception;
 
 public enum ErrorType {
     ACCOUNT_NOT_FOUND("001", "Account not found"),

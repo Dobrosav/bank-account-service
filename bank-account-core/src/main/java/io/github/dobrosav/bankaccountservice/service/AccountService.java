@@ -1,4 +1,4 @@
-package rs.yettelbank.bankaccountservice.service;
+package io.github.dobrosav.bankaccountservice.service;
 
 import org.apache.coyote.BadRequestException;
 import org.slf4j.Logger;
@@ -8,18 +8,18 @@ import org.springframework.http.HttpStatus;
 import org.springframework.kafka.core.KafkaTemplate;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
-import rs.yettelbank.bankaccountservice.api.model.event.TransactionEventDTO;
-import rs.yettelbank.bankaccountservice.api.model.request.OpenAccountRequestDTO;
-import rs.yettelbank.bankaccountservice.api.model.response.AccountResponseDTO;
-import rs.yettelbank.bankaccountservice.db.entity.Account;
-import rs.yettelbank.bankaccountservice.db.repo.AccountRepo;
-import rs.yettelbank.bankaccountservice.exception.AccountNotFoundException;
-import rs.yettelbank.bankaccountservice.exception.ErrorType;
-import rs.yettelbank.bankaccountservice.exception.ServiceException;
-import rs.yettelbank.bankaccountservice.mapper.MapperDtoJpa;
-import rs.yettelbank.bankaccountservice.model.AccountStatus;
-import rs.yettelbank.bankaccountservice.model.AccountType;
-import rs.yettelbank.bankaccountservice.model.TransactionType;
+import io.github.dobrosav.bankaccountservice.api.model.event.TransactionEventDTO;
+import io.github.dobrosav.bankaccountservice.api.model.request.OpenAccountRequestDTO;
+import io.github.dobrosav.bankaccountservice.api.model.response.AccountResponseDTO;
+import io.github.dobrosav.bankaccountservice.db.entity.Account;
+import io.github.dobrosav.bankaccountservice.db.repo.AccountRepo;
+import io.github.dobrosav.bankaccountservice.exception.AccountNotFoundException;
+import io.github.dobrosav.bankaccountservice.exception.ErrorType;
+import io.github.dobrosav.bankaccountservice.exception.ServiceException;
+import io.github.dobrosav.bankaccountservice.mapper.MapperDtoJpa;
+import io.github.dobrosav.bankaccountservice.model.AccountStatus;
+import io.github.dobrosav.bankaccountservice.model.AccountType;
+import io.github.dobrosav.bankaccountservice.model.TransactionType;
 
 import java.math.BigDecimal;
 import java.time.LocalDate;

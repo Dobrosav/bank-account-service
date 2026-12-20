@@ -1,11 +1,11 @@
-package rs.yettelbank.bankaccountservice;
+package io.github.dobrosav.bankaccountservice;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
-import rs.yettelbank.bankaccountservice.db.entity.Account;
-import rs.yettelbank.bankaccountservice.db.repo.AccountRepo;
-import rs.yettelbank.bankaccountservice.model.AccountStatus;
-import rs.yettelbank.bankaccountservice.model.AccountType;
+import io.github.dobrosav.bankaccountservice.db.entity.Account;
+import io.github.dobrosav.bankaccountservice.db.repo.AccountRepo;
+import io.github.dobrosav.bankaccountservice.model.AccountStatus;
+import io.github.dobrosav.bankaccountservice.model.AccountType;
 
 import java.math.BigDecimal;
 import java.time.LocalDate;

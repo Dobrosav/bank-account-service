@@ -1,9 +1,9 @@
-package rs.yettelbank.bankaccountservice.api.model.request;
+package io.github.dobrosav.bankaccountservice.api.model.request;
 
 import jakarta.validation.constraints.Min;
 import jakarta.validation.constraints.NotNull;
-import rs.yettelbank.bankaccountservice.db.entity.Account;
-import rs.yettelbank.bankaccountservice.model.AccountType;
+import io.github.dobrosav.bankaccountservice.db.entity.Account;
+import io.github.dobrosav.bankaccountservice.model.AccountType;
 
 import java.io.Serializable;
 import java.util.Objects;

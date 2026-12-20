@@ -1,4 +1,4 @@
-package rs.yettelbank.bankaccountservice.exception;
+package io.github.dobrosav.bankaccountservice.exception;
 
 import org.springframework.http.HttpStatus;
 

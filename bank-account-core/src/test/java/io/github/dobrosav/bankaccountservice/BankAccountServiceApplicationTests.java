@@ -1,4 +1,4 @@
-package rs.yettelbank.bankaccountservice;
+package io.github.dobrosav.bankaccountservice;
 
 import org.apache.coyote.BadRequestException;
 import org.junit.jupiter.api.BeforeEach;
@@ -6,16 +6,16 @@ import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.mock.mockito.MockBean;
 import org.springframework.kafka.core.KafkaTemplate;
-import rs.yettelbank.bankaccountservice.api.model.event.TransactionEventDTO;
-import rs.yettelbank.bankaccountservice.api.model.request.OpenAccountRequestDTO;
-import rs.yettelbank.bankaccountservice.api.model.response.AccountResponseDTO;
-import rs.yettelbank.bankaccountservice.db.entity.Account;
-import rs.yettelbank.bankaccountservice.db.repo.AccountRepo;
-import rs.yettelbank.bankaccountservice.mapper.MapperDtoJpa;
-import rs.yettelbank.bankaccountservice.model.AccountStatus;
-import rs.yettelbank.bankaccountservice.model.AccountType;
-import rs.yettelbank.bankaccountservice.model.TransactionType;
-import rs.yettelbank.bankaccountservice.service.AccountService;
+import io.github.dobrosav.bankaccountservice.api.model.event.TransactionEventDTO;
+import io.github.dobrosav.bankaccountservice.api.model.request.OpenAccountRequestDTO;
+import io.github.dobrosav.bankaccountservice.api.model.response.AccountResponseDTO;
+import io.github.dobrosav.bankaccountservice.db.entity.Account;
+import io.github.dobrosav.bankaccountservice.db.repo.AccountRepo;
+import io.github.dobrosav.bankaccountservice.mapper.MapperDtoJpa;
+import io.github.dobrosav.bankaccountservice.model.AccountStatus;
+import io.github.dobrosav.bankaccountservice.model.AccountType;
+import io.github.dobrosav.bankaccountservice.model.TransactionType;
+import io.github.dobrosav.bankaccountservice.service.AccountService;
 
 import java.math.BigDecimal;
 import java.time.LocalDate;

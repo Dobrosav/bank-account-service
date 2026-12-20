@@ -1,6 +1,6 @@
-package rs.yettelbank.bankaccountservice.api.model.event;
+package io.github.dobrosav.bankaccountservice.api.model.event;
 
-import rs.yettelbank.bankaccountservice.model.TransactionType;
+import io.github.dobrosav.bankaccountservice.model.TransactionType;
 import java.math.BigDecimal;
 
 public class TransactionEventDTO {

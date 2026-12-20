@@ -1,4 +1,4 @@
-package rs.yettelbank.bankaccountservice;
+package io.github.dobrosav.bankaccountservice;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

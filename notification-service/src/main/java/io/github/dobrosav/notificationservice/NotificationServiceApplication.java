@@ -1,4 +1,4 @@
-package rs.yettelbank.notificationservice;
+package io.github.dobrosav.notificationservice;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

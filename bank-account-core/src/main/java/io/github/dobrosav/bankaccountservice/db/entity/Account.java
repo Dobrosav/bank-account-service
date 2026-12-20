@@ -1,8 +1,8 @@
-package rs.yettelbank.bankaccountservice.db.entity;
+package io.github.dobrosav.bankaccountservice.db.entity;
 
 import jakarta.persistence.*;
-import rs.yettelbank.bankaccountservice.model.AccountStatus;
-import rs.yettelbank.bankaccountservice.model.AccountType;
+import io.github.dobrosav.bankaccountservice.model.AccountStatus;
+import io.github.dobrosav.bankaccountservice.model.AccountType;
 
 import java.math.BigDecimal;
 import java.time.LocalDate;

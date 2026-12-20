@@ -1,13 +1,11 @@
-package rs.yettelbank.notificationservice.listener;
+package io.github.dobrosav.notificationservice.listener;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.kafka.annotation.KafkaListener;
 import org.springframework.stereotype.Component;
 
-import rs.yettelbank.notificationservice.event.TransactionEventDTO;
-import rs.yettelbank.notificationservice.event.TransactionEventDTO.TransactionType;
-import java.math.BigDecimal;
+import io.github.dobrosav.notificationservice.event.TransactionEventDTO;
 
 @Component
 public class TransactionEventListener {

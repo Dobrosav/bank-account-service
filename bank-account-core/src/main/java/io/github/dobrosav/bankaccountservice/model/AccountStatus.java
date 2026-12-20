@@ -1,4 +1,4 @@
-package rs.yettelbank.bankaccountservice.model;
+package io.github.dobrosav.bankaccountservice.model;
 
 public enum AccountStatus {
     ACTIVE,

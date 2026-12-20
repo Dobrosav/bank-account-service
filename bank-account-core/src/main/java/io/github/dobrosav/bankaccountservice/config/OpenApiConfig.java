@@ -1,4 +1,4 @@
-package rs.yettelbank.bankaccountservice.config;
+package io.github.dobrosav.bankaccountservice.config;
 
 import io.swagger.v3.oas.models.OpenAPI;
 import io.swagger.v3.oas.models.info.Contact;

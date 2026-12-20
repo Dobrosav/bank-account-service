@@ -1,4 +1,4 @@
-package rs.yettelbank.bankaccountservice.api.model.request;
+package io.github.dobrosav.bankaccountservice.api.model.request;
 
 import jakarta.validation.constraints.DecimalMin;
 import jakarta.validation.constraints.NotNull;

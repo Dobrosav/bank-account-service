@@ -1,9 +1,9 @@
-package rs.yettelbank.bankaccountservice.mapper;
+package io.github.dobrosav.bankaccountservice.mapper;
 
 import org.mapstruct.Mapper;
 import org.mapstruct.factory.Mappers;
-import rs.yettelbank.bankaccountservice.api.model.response.AccountResponseDTO;
-import rs.yettelbank.bankaccountservice.db.entity.Account;
+import io.github.dobrosav.bankaccountservice.api.model.response.AccountResponseDTO;
+import io.github.dobrosav.bankaccountservice.db.entity.Account;
 
 @Mapper
 public interface MapperDtoJpa {

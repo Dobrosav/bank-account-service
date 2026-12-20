@@ -1,4 +1,4 @@
-package rs.yettelbank.notificationservice.event;
+package io.github.dobrosav.notificationservice.event;
 
 import java.math.BigDecimal;
 
