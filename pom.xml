@@ -8,7 +8,7 @@
 		<version>3.3.0</version>
 		<relativePath/> </parent>
 
-	<groupId>rs.yettelbank</groupId>
+	<groupId>io.github.dobrosav</groupId>
 	<artifactId>bank-system-parent</artifactId>
 	<version>0.0.1</version>
 	<packaging>pom</packaging>

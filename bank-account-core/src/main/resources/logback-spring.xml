@@ -23,7 +23,7 @@
         </encoder>
     </appender>
 
-    <logger name="rs.yettelbank.bankaccountservice" level="DEBUG"/>
+    <logger name="io.github.dobrosav.bankaccountservice" level="DEBUG"/>
     <logger name="com.microsoft.sqlserver.jdbc" level="WARN"/>
 
     <root level="INFO">
