@@ -1,4 +1,4 @@
-package rs.yettelbank.bankaccountservice.api.model.response;
+package io.github.dobrosav.bankaccountservice.api.model.response;
 
 import com.fasterxml.jackson.annotation.JsonInclude;
 

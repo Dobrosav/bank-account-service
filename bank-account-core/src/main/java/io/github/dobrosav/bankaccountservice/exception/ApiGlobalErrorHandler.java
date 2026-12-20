@@ -1,4 +1,4 @@
-package rs.yettelbank.bankaccountservice.exception;
+package io.github.dobrosav.bankaccountservice.exception;
 
 import org.apache.coyote.BadRequestException;
 import org.slf4j.Logger;
@@ -16,8 +16,8 @@ import org.springframework.web.bind.annotation.ExceptionHandler;
 import org.springframework.web.bind.annotation.ResponseBody;
 import org.springframework.web.bind.annotation.ResponseStatus;
 import org.springframework.web.servlet.NoHandlerFoundException;
-import rs.yettelbank.bankaccountservice.api.model.response.ApiErrorResponse;
-import rs.yettelbank.bankaccountservice.api.model.response.ApiResponseWrapper;
+import io.github.dobrosav.bankaccountservice.api.model.response.ApiErrorResponse;
+import io.github.dobrosav.bankaccountservice.api.model.response.ApiResponseWrapper;
 
 import java.util.List;
 import java.util.StringJoiner;
